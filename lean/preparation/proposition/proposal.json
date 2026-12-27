@@ -1,0 +1,117 @@
+{
+  "clauses": [
+    {
+      "excerpt": "equilateral triangle of side n",
+      "id": "board",
+      "lean_fragment": "x 0 + x 1 + x 2 = 3 * (n : ℤ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "polyiamonds",
+      "id": "connected",
+      "lean_fragment": "s.card = n ∧ ferudunConnected s",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "rotation, reflection and translation of the grid",
+      "id": "congruent",
+      "lean_fragment": "s.image (fun x i => e * x (σ i) + 3 * b i) = t",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "n congruent polyiamonds",
+      "id": "count",
+      "lean_fragment": "u.card = n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "tile an equilateral triangle",
+      "id": "cover",
+      "lean_fragment": "ferudunCell n x ↔ ∃ s ∈ u, x ∈ s",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "tile an equilateral triangle",
+      "id": "disjoint",
+      "lean_fragment": "∀ x ∈ s, x ∈ t → s = t",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "For k >= 1",
+      "id": "parameter",
+      "lean_fragment": "∀ k : ℕ, 1 ≤ k",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(3*k^2) >= 1",
+      "id": "construction",
+      "lean_fragment": "ferudunTiling (3 * k ^ 2) u",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-de5986d0dddff66de1a274b0641c3aa2c9a9e0d8",
+  "reading": {
+    "en": {
+      "contribution": "The dilation of the smallest pinwheel gives an infinite family of nonsquare side lengths.",
+      "credit": "Alper Ferudun described the construction in the comments and illustrated it with examples.",
+      "motivation": "Can the pinwheel made of three trapezoids be used at larger sizes?",
+      "statement": "For an integer $n\\ge1$, take the equilateral triangle of side $n$ on the unit triangular grid. Partition its $n^2$ unit triangles into $n$ unlabelled pieces of $n$ cells each. The cells of each piece must be connected by paths across full edges. Any piece must be movable onto any other by a symmetry of the infinite triangular grid, allowing translations, rotations and reflections.\n\nFor every integer $k\\ge1$ there is such a tiling when $n=3k^2$.",
+      "title": "Tiling a triangle whose side is three times a square"
+    },
+    "zh": {
+      "contribution": "把最小的风车形图案按整数倍放大，可以得到无穷多个非平方数边长的例子。",
+      "credit": "Alper Ferudun 在评论中给出了构造和实例图。",
+      "motivation": "能否用三块梯形组成的小风车铺出更大的正三角形？",
+      "statement": "在单位三角格中，对整数 $n\\ge1$ 取边长为 $n$ 的正三角形。把它的 $n^2$ 个单位三角形分成 $n$ 块不编号的拼块，每块含 $n$ 格，块内任意两格能沿共用整条边的格子相连。任意一块都能通过保持整个三角格的平移、旋转、反射或其复合移到另一块上。\n\n对每个整数 $k\\ge1$，当 $n=3k^2$ 时，存在这样的铺法。",
+      "title": "铺满边长为三倍平方数的正三角形"
+    }
+  },
+  "repository": "lean4human/L4H-20261227-044557-0CE6-FerudunTripleSquareSideTiling",
+  "review_scope": {
+    "boundary_cases": "The parameter begins at one and has no upper bound.",
+    "correspondence": {
+      "conclusion": "The conclusion requires a tiling at every side of the stated form. It does not require every solution to arise by the stated construction. At parameter one this is the side-three example.",
+      "correspondence": "The three coordinates are the barycentric coordinates of a cell centre in the large triangle multiplied by three times its side length. Positive triples with common residue one or two encode the two cell orientations. Neighbouring centres differ by a permutation of a vector with components one, one and negative two, or its negative. This is precisely squared length six in these coordinates. Every nonempty proper subset of a piece must have an adjacent cell across the cut. A common sign and one permutation yield the twelve linear grid symmetries. The added triple is divisible by three coordinatewise. Since the nonempty image also has coordinate sum three times the side, this permits exactly the translations of the lattice in its affine plane. Finite sets of pieces omit labels, and the two final conditions require coverage and disjointness. The conclusion requires a tiling at every side of the stated form. It does not require every solution to arise by the stated construction. At parameter one this is the side-three example.",
+      "definitions": "Positive integer sides in the triangular grid. A tiling partitions all unit cells into as many unlabelled congruent edge-connected pieces as the side length. Reflections are allowed.",
+      "hypotheses": "Every positive integer scale factor.",
+      "reviewer": "site-review-b8GLGN2pgVPSBb-3eeNrkTfPo6vtDCNDG0djGOnUTpY",
+      "scope": "The parameter begins at one and has no upper bound.",
+      "source_statement": "For an integer $n\\ge1$, take the equilateral triangle of side $n$ on the unit triangular grid. Partition its $n^2$ unit triangles into $n$ unlabelled pieces of $n$ cells each. The cells of each piece must be connected by paths across full edges. Any piece must be movable onto any other by a symmetry of the infinite triangular grid, allowing translations, rotations and reflections.\n\nFor every integer $k\\ge1$ there is such a tiling when $n=3k^2$."
+    },
+    "dependencies": "Finite sets of cells, permutations of three coordinates, integer arithmetic and symmetries of the triangular grid.",
+    "domains": "Positive integer sides in the triangular grid. A tiling partitions all unit cells into as many unlabelled congruent edge-connected pieces as the side length. Reflections are allowed.",
+    "nonvacuity": "The first parameter gives the illustrated three-trapezoid tiling.",
+    "preparer": "site-publication-de5986d0dddff66de1a274b0641c3aa2c9a9e0d8",
+    "reviewer": "site-review-b8GLGN2pgVPSBb-3eeNrkTfPo6vtDCNDG0djGOnUTpY",
+    "source_sha256": "56bf4f6ffd862e741c59c2aac924cd6249d32ef0b09b16fd7bcdaf9f7603503c",
+    "target_digest": "3c388f57e1c6d7550a9339c124d4ecb0d6e5ec046aa2b00985a7287a0a612357"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Alper Ferudun"
+    ],
+    "locator": "Alper Ferudun, OEIS A397706, revision fifty-five, lines four to eight, the second construction on line eight.",
+    "path": "README.md",
+    "prior_credit": "Alper Ferudun described the construction in the comments and illustrated it with examples.",
+    "revision": "de5986d0dddff66de1a274b0641c3aa2c9a9e0d8",
+    "sha256": "56bf4f6ffd862e741c59c2aac924cd6249d32ef0b09b16fd7bcdaf9f7603503c"
+  },
+  "source_digest": "56bf4f6ffd862e741c59c2aac924cd6249d32ef0b09b16fd7bcdaf9f7603503c",
+  "sources": {
+    "README.md": {
+      "sha256": "56bf4f6ffd862e741c59c2aac924cd6249d32ef0b09b16fd7bcdaf9f7603503c"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Defs\nimport Mathlib.Data.Finset.Card\nimport Mathlib.Data.Finset.Image\nimport Mathlib.Data.Fintype.Pi\n\ndef ferudunCell (n : ℕ) (x : Fin 3 → ℤ) : Prop :=\n  x 0 + x 1 + x 2 = 3 * (n : ℤ) ∧\n  (∃ r : ℤ, (r = 1 ∨ r = 2) ∧ ∀ i, 0 < x i ∧ x i % 3 = r)\n\ndef ferudunAdjacent (x y : Fin 3 → ℤ) : Prop :=\n  (x 0 - y 0)^2 + (x 1 - y 1)^2 + (x 2 - y 2)^2 = 6\n\ndef ferudunConnected (s : Finset (Fin 3 → ℤ)) : Prop :=\n  s.Nonempty ∧ ∀ t : Finset (Fin 3 → ℤ), t ⊆ s → t.Nonempty → t ≠ s →\n    ∃ x ∈ t, ∃ y ∈ s, y ∉ t ∧ ferudunAdjacent x y\n\ndef ferudunCongruent (s t : Finset (Fin 3 → ℤ)) : Prop :=\n  ∃ (σ : Equiv.Perm (Fin 3)) (e : ℤ) (b : Fin 3 → ℤ),\n    (e = 1 ∨ e = -1) ∧\n    s.image (fun x i => e * x (σ i) + 3 * b i) = t\n\ndef ferudunTiling (n : ℕ) (u : Finset (Finset (Fin 3 → ℤ))) : Prop :=\n  u.card = n ∧\n  (∀ s ∈ u, s.card = n ∧ ferudunConnected s) ∧\n  (∀ s ∈ u, ∀ t ∈ u, ferudunCongruent s t) ∧\n  (∀ x, ferudunCell n x ↔ ∃ s ∈ u, x ∈ s) ∧\n  (∀ s ∈ u, ∀ t ∈ u, ∀ x ∈ s, x ∈ t → s = t)\n\ndef wishpool_target_prop : Prop :=\n  ∀ k : ℕ, 1 ≤ k →\n    ∃ u : Finset (Finset (Fin 3 → ℤ)), ferudunTiling (3 * k ^ 2) u\n",
+    "state": "preparing",
+    "target_digest": "3c388f57e1c6d7550a9339c124d4ecb0d6e5ec046aa2b00985a7287a0a612357"
+  },
+  "target_id": "proposition"
+}
