@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-044557-0CE6-FerudunTripleSquareSideTiling",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "3c388f57e1c6d7550a9339c124d4ecb0d6e5ec046aa2b00985a7287a0a612357",
+      "source": {
+        "revision": "de5986d0dddff66de1a274b0641c3aa2c9a9e0d8",
+        "path": "README.md",
+        "sha256": "56bf4f6ffd862e741c59c2aac924cd6249d32ef0b09b16fd7bcdaf9f7603503c",
+        "authors": [
+          "Alper Ferudun"
+        ],
+        "locator": "Alper Ferudun, OEIS A397706, revision fifty-five, lines four to eight, the second construction on line eight.",
+        "prior_credit": "Alper Ferudun described the construction in the comments and illustrated it with examples."
+      },
+      "reading": {
+        "en": {
+          "statement": "For an integer $n\\ge1$, take the equilateral triangle of side $n$ on the unit triangular grid. Partition its $n^2$ unit triangles into $n$ unlabelled pieces of $n$ cells each. The cells of each piece must be connected by paths across full edges. Any piece must be movable onto any other by a symmetry of the infinite triangular grid, allowing translations, rotations and reflections.\n\nFor every integer $k\\ge1$ there is such a tiling when $n=3k^2$.",
+          "title": "Tiling a triangle whose side is three times a square",
+          "value": "The dilation of the smallest pinwheel gives an infinite family of nonsquare side lengths."
+        },
+        "zh": {
+          "statement": "在单位三角格中，对整数 $n\\ge1$ 取边长为 $n$ 的正三角形。把它的 $n^2$ 个单位三角形分成 $n$ 块不编号的拼块，每块含 $n$ 格，块内任意两格能沿共用整条边的格子相连。任意一块都能通过保持整个三角格的平移、旋转、反射或其复合移到另一块上。\n\n对每个整数 $k\\ge1$，当 $n=3k^2$ 时，存在这样的铺法。",
+          "title": "铺满边长为三倍平方数的正三角形",
+          "value": "把最小的风车形图案按整数倍放大，可以得到无穷多个非平方数边长的例子。"
+        }
+      }
+    }
+  }
 }
