@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "3c388f57e1c6d7550a9339c124d4ecb0d6e5ec046aa2b00985a7287a0a612357",
-      "source": {
-        "revision": "de5986d0dddff66de1a274b0641c3aa2c9a9e0d8",
-        "path": "README.md",
-        "sha256": "56bf4f6ffd862e741c59c2aac924cd6249d32ef0b09b16fd7bcdaf9f7603503c",
-        "authors": [
-          "Alper Ferudun"
-        ],
-        "locator": "Alper Ferudun, OEIS A397706, revision fifty-five, lines four to eight, the second construction on line eight.",
-        "prior_credit": "Alper Ferudun described the construction in the comments and illustrated it with examples."
-      },
       "reading": {
         "en": {
           "statement": "For an integer $n\\ge1$, take the equilateral triangle of side $n$ on the unit triangular grid. Partition its $n^2$ unit triangles into $n$ unlabelled pieces of $n$ cells each. The cells of each piece must be connected by paths across full edges. Any piece must be movable onto any other by a symmetry of the infinite triangular grid, allowing translations, rotations and reflections.\n\nFor every integer $k\\ge1$ there is such a tiling when $n=3k^2$.",
@@ -35,7 +23,43 @@
           "title": "铺满边长为三倍平方数的正三角形",
           "value": "把最小的风车形图案按整数倍放大，可以得到无穷多个非平方数边长的例子。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The parameter begins at one and has no upper bound.",
+        "correspondence": {
+          "conclusion": "The conclusion requires a tiling at every side of the stated form. It does not require every solution to arise by the stated construction. At parameter one this is the side-three example.",
+          "correspondence": "The three coordinates are the barycentric coordinates of a cell centre in the large triangle multiplied by three times its side length. Positive triples with common residue one or two encode the two cell orientations. Neighbouring centres differ by a permutation of a vector with components one, one and negative two, or its negative. This is precisely squared length six in these coordinates. Every nonempty proper subset of a piece must have an adjacent cell across the cut. A common sign and one permutation yield the twelve linear grid symmetries. The added triple is divisible by three coordinatewise. Since the nonempty image also has coordinate sum three times the side, this permits exactly the translations of the lattice in its affine plane. Finite sets of pieces omit labels, and the two final conditions require coverage and disjointness. The conclusion requires a tiling at every side of the stated form. It does not require every solution to arise by the stated construction. At parameter one this is the side-three example.",
+          "definitions": "Positive integer sides in the triangular grid. A tiling partitions all unit cells into as many unlabelled congruent edge-connected pieces as the side length. Reflections are allowed.",
+          "hypotheses": "Every positive integer scale factor.",
+          "reviewer": "site-review-b8GLGN2pgVPSBb-3eeNrkTfPo6vtDCNDG0djGOnUTpY",
+          "scope": "The parameter begins at one and has no upper bound.",
+          "source_statement": "For an integer $n\\ge1$, take the equilateral triangle of side $n$ on the unit triangular grid. Partition its $n^2$ unit triangles into $n$ unlabelled pieces of $n$ cells each. The cells of each piece must be connected by paths across full edges. Any piece must be movable onto any other by a symmetry of the infinite triangular grid, allowing translations, rotations and reflections.\n\nFor every integer $k\\ge1$ there is such a tiling when $n=3k^2$."
+        },
+        "dependencies": "Finite sets of cells, permutations of three coordinates, integer arithmetic and symmetries of the triangular grid.",
+        "domains": "Positive integer sides in the triangular grid. A tiling partitions all unit cells into as many unlabelled congruent edge-connected pieces as the side length. Reflections are allowed.",
+        "evidence": {
+          "audit_sha256": "b246f7e12b6e7c66fd54e19cb612fe646ccedb12df5a86dd16a3e62b3b77a988",
+          "owner_pull_request": 1,
+          "proposal_sha256": "373ae621b3c12573937105390a010a0d00c503e7b3c6816b2663cdf316325cf3"
+        },
+        "nonvacuity": "The first parameter gives the illustrated three-trapezoid tiling.",
+        "preparer": "site-publication-de5986d0dddff66de1a274b0641c3aa2c9a9e0d8",
+        "reviewer": "site-review-b8GLGN2pgVPSBb-3eeNrkTfPo6vtDCNDG0djGOnUTpY",
+        "source_sha256": "56bf4f6ffd862e741c59c2aac924cd6249d32ef0b09b16fd7bcdaf9f7603503c",
+        "target_digest": "3c388f57e1c6d7550a9339c124d4ecb0d6e5ec046aa2b00985a7287a0a612357"
+      },
+      "source": {
+        "authors": [
+          "Alper Ferudun"
+        ],
+        "locator": "Alper Ferudun, OEIS A397706, revision fifty-five, lines four to eight, the second construction on line eight.",
+        "path": "README.md",
+        "prior_credit": "Alper Ferudun described the construction in the comments and illustrated it with examples.",
+        "revision": "de5986d0dddff66de1a274b0641c3aa2c9a9e0d8",
+        "sha256": "56bf4f6ffd862e741c59c2aac924cd6249d32ef0b09b16fd7bcdaf9f7603503c"
+      },
+      "state": "ready",
+      "target_digest": "3c388f57e1c6d7550a9339c124d4ecb0d6e5ec046aa2b00985a7287a0a612357"
     }
   }
 }
